@@ -8,9 +8,11 @@ If you've installed but not yet initialized LXD pleas run `lxd init` and accept 
 
 ### Verify the Snap Package
 Check to make sure that you've got the intended version of LXD installed.
+
 `snap list`
 
 The output should look like the following:
+
 `Name  Version    Rev   Developer  Notes`
 
 `core  16-2.31.2  4206  canonical  core`
@@ -37,3 +39,6 @@ You should now have a single container running.
 `lxc list`
 
 ![one container](https://github.com/vhajdari/testsite/blob/master/lxc_list_1.png)
+
+### All set!
+Congratulations! At this point you should have a fully working and configured instance of LXD on your system.
