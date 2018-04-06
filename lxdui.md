@@ -47,4 +47,4 @@ When the app starts open a browser to the following link to access the app:
 [http://127.0.0.1:15151](http://127.0.0.1:15151)
 
 Verion 2.0 introduces a new command line interface (CLI) for managing LXDUI.  
-Learn more about the CLI, `lui`, here. 
+Learn more about the CLI, `lui`, [here](https://github.com/AdaptiveScale/lxdui/wiki/LXDUI's-CLI). 
