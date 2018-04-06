@@ -32,5 +32,5 @@ Version 2.0 of LXDUI is a complete rewrite based on [Python 3](https://www.pytho
 
 Accept all the defaults for the prompts from `lxd init`.  For further instructions on installing and configuring LXD please refer to the following [link](https://linuxcontainers.org/lxd/getting-started-cli/).
 
-# Install LXDUI
+### Install LXDUI
 Follow the instructions located [here](https://github.com/AdaptiveScale/lxdui/wiki/Installing-LXDUI-2.0) to install LXDUI.
