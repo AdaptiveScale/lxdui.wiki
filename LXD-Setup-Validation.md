@@ -20,13 +20,10 @@ The output should look like the following:
 
 ### List Containers
 At this point there should be no containers installed on your system.  You can check with:
+
 `lxc list`
 
-`+------+-------+------+------+------+-----------+`
-
-`| NAME | STATE | IPV4 | IPV6 | TYPE | SNAPSHOTS |`
-
-`+------+-------+------+------+------+-----------+`
+![no containers](https://github.com/vhajdari/testsite/blob/master/lxc_list_0.png)
 
 
 ### Create a Container
@@ -36,14 +33,7 @@ Create a tiny container to make sure that LXD is operating properly.
 
 ### Verify Container Creation
 You should now have a single container running.
+
 `lxc list`
 
-`+------+---------+----------------------+----------------------------------------------+------------+-----------+`
-
-> `| NAME |  STATE  |         IPV4         |                     IPV6                     |    TYPE    | SNAPSHOTS |`
-
-`+------+---------+----------------------+----------------------------------------------+------------+-----------+`
-
-`| cnt1 | RUNNING | 10.117.103.13 (eth0) | fd42:8445:908:a7dc:216:3eff:fec0:3c22 (eth0) | PERSISTENT | 0         |`
-
-`+------+---------+----------------------+----------------------------------------------+------------+-----------+`
+![one container](https://github.com/vhajdari/testsite/blob/master/lxc_list_1.png)
