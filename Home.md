@@ -1,5 +1,3 @@
 Welcome to the lxdui wiki!
 
-# SCREENCAST: lxdui setup
-
-![lxdui installation screencast](https://github.com/vhajdari/testsite/blob/master/lxdui_setup.gif)
+This section will be updated soon with new documentation for version 2.0
