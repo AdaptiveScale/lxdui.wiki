@@ -6,7 +6,7 @@ These instructions are targeted for an Ubuntu distribution, but you should be ab
 
 
 ## Install
-**1.** Install Prerequisites - link
+**1.** Install Prerequisites - [here](https://github.com/AdaptiveScale/lxdui/wiki/Installing-the-Prerequisites)
 
 **2.** Clone LXDUI from the GitHub repo:
 
