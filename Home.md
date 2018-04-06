@@ -5,6 +5,9 @@ Learn more about Linux containers and LXD/LXC here: [linuxcontainers.org](https:
 LXDUI leverages LXD's Python client library, **pylxd** 
 [(https://github.com/lxc/pylxd)](https://github.com/lxc/pylxd), for interacting with the LXD REST API.  It allows for rapid provisioning and management of large number of containers from a web browser, and you can simultaneously create any number of containers, even from multiple images, in one step.
 
+## Version 2.0
+Version 2.0 of LXDUI is a complete rewrite of the application that better exposes LXD's feature set with additional functionality. A new CLI is now available for managing LXDUI as well. Learn more about the CLI, `lui`, [here](https://github.com/AdaptiveScale/lxdui/wiki/LXDUI's-CLI). 
+
 ## Screencast
 Here's a screencast that demonstrates the use of the UI.  -- [Screencast](https://github.com/AdaptiveScale/lxdui/wiki/Screencast)
 ##
@@ -45,6 +48,3 @@ or use the new CLI:  &nbsp;&nbsp;`lui start`
 
 When the app starts open a browser to the following link to access the app:
 [http://127.0.0.1:15151](http://127.0.0.1:15151)
-
-Verion 2.0 introduces a new command line interface (CLI) for managing LXDUI.  
-Learn more about the CLI, `lui`, [here](https://github.com/AdaptiveScale/lxdui/wiki/LXDUI's-CLI). 
