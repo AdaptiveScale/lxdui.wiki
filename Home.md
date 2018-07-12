@@ -33,18 +33,32 @@ These instructions are targeted for an Ubuntu distribution, but you should be ab
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `source mytestenv/bin/activate`
 
-**4.** Run Setup
+**4.** Run the Installer (Setup)
+
+You have a couple of options here.  You can use pip or setuptools.  Regardless of which way you chose to install it please make sure to upgrade pip first.
+
+`pip install --upgrade pip`
+
+To install with pip:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `cd lxdui`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `pip install .`
+
+To install with setuptools:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `cd lxdui`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `python3 setup.py install`
 
-
-### Start LXDUI
+## Start LXDUI
 At this point LXDUI should be installed and ready to start.
 
 To start the app run: `python3 run.py start`  
-or use the new CLI:  &nbsp;&nbsp;`lui start`
+or use the new CLI:  &nbsp;&nbsp;`lxdui start`
 
 When the app starts open a browser to the following link to access the app:
 [http://127.0.0.1:15151](http://127.0.0.1:15151)
+
+Verion 2.0 introduced a new command line interface (CLI) for managing LXDUI.  
+Learn more about the CLI, `lxdui`, [here.](https://github.com/AdaptiveScale/lxdui/wiki/LXDUI's-CLI)
