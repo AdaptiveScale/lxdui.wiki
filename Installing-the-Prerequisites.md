@@ -24,7 +24,7 @@ Version 2.0 of LXDUI is a complete rewrite based on [Python 3](https://www.pytho
 
 
 ## Installation:
-`sudo apt install -y git build-essential libssl-dev python3-venv python3-dev zfsutils-linux bridge-utils`
+`sudo apt install -y git build-essential libssl-dev python3-venv python3-pip python3-dev zfsutils-linux bridge-utils`
 
 `sudo snap install lxd`
 
