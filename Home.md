@@ -42,13 +42,13 @@ These instructions are targeted for an Ubuntu distribution, but you should be ab
 
 You have a couple of options here.  You can use pip or setuptools.  Regardless of which way you chose to install it please make sure to upgrade pip first.
 
-`pip install --upgrade pip`
+`pip3 install --upgrade pip`
 
 To install with pip:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `cd lxdui`
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `pip install .`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `pip3 install .`
 
 To install with setuptools:
 
