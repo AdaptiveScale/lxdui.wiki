@@ -18,6 +18,11 @@ As the name suggests, LXDUI is a visual interface for the LXD & LXC toolset.  In
 
 These instructions are targeted for an Ubuntu distribution, but you should be able to adapt the instructions to use in any distribution where LXD is supported.
 
+> **Note:**
+> If you are on Ubuntu 16 or 18 you can use the following script that automates the whole installation process.  To run the installer just copy the following command to your bash shell:
+>
+> `bash <(curl -fsSL https://gist.githubusercontent.com/vhajdari/f1a4bbfc30e1096ed285ffb2772f8f2f/raw/23d269cddc18373c4d3eb6b103cb3834b1c7d61c/lxdui-install.sh)`
+
 ### Install
 **1.** Install the Prerequisites - [instructions here](https://github.com/AdaptiveScale/lxdui/wiki/Installing-the-Prerequisites)
 
