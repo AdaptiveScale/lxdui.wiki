@@ -23,6 +23,8 @@ These instructions are targeted for an Ubuntu distribution, but you should be ab
 >
 > `bash <(curl -fsSL https://gist.githubusercontent.com/vhajdari/f1a4bbfc30e1096ed285ffb2772f8f2f/raw/23d269cddc18373c4d3eb6b103cb3834b1c7d61c/lxdui-install.sh)`
 
+For Fedora users - [instructions here](https://github.com/AdaptiveScale/lxdui/blob/master/wiki/README-FEDORA.md)
+
 ### Install
 **1.** Install the Prerequisites - [instructions here](https://github.com/AdaptiveScale/lxdui/wiki/Installing-the-Prerequisites)
 
